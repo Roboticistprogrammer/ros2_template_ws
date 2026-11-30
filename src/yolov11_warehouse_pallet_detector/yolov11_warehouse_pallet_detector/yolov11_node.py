@@ -45,7 +45,6 @@ class Yolov11Detector(Node):
         self.declare_parameter('detections_topic', '/camera/detections')
         self.declare_parameter('confidence_threshold', 0.25)
         self.declare_parameter('device', '')
-        self.declare_parameter('use_sim_time', False)
 
         model_path = self.get_parameter('model_path').value
         image_topic = self.get_parameter('image_topic').value
